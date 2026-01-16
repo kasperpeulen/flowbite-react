@@ -1,0 +1,506 @@
+[11:34:39.061] [INFO] Storybook upgrade - v10.2.0-beta.0
+[11:34:39.063] [INFO] Detecting projects...
+[11:34:39.063] [DEBUG] Finding Storybook projects...
+[11:34:39.084] [DEBUG] Found 1 Storybook projects
+[11:34:39.085] [INFO] Detecting projects: 1 projects
+[11:34:39.085] [DEBUG] Getting Storybook data...
+[11:34:39.085] [DEBUG] Getting Storybook info...
+[11:34:39.154] [DEBUG] Loading main config...
+[11:34:39.154] [DEBUG] Getting stories paths...
+[11:34:39.169] [DEBUG] Getting package manager...
+[11:34:39.391] [DEBUG] Getting package.json info for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:39.391] [DEBUG] Getting Storybook version...
+[11:34:39.391] [DEBUG] Detecting CSF factory usage...
+[11:34:39.406] [DEBUG] /apps/storybook/.storybook - Validating before version... 10.0.2
+[11:34:39.406] [DEBUG] /apps/storybook/.storybook - Validating upgrade compatibility...
+[11:34:39.406] [DEBUG] /apps/storybook/.storybook - Fetching NPM version information...
+[11:34:39.406] [DEBUG] Getting CLI versions from NPM for storybook...
+[11:34:39.406] [DEBUG] Executing command: npm info storybook version
+[11:34:39.410] [DEBUG] Getting CLI versions from NPM for storybook@next...
+[11:34:39.410] [DEBUG] Executing command: npm info storybook@next version
+[11:34:39.842] [DEBUG] /apps/storybook/.storybook - Evaluating blockers...
+[11:34:39.848] [DEBUG] Getting installed version for @storybook/experimental-addon-test...
+[11:34:39.848] [DEBUG] Executing command: npm ls --json --depth=99
+[11:34:40.759] [DEBUG] Executing command: npm ls --json --depth=0
+[11:34:41.629] [DEBUG] An issue occurred while trying to find dependencies metadata using npm: ExecaError: Command failed with exit code 1: npm ls --json '--depth=0'
+
+{
+  "version": "0.0.0",
+  "name": "root",
+  "problems": [
+    "invalid: @/storybook@0.0.0 /Users/kasperpeulen/repos/flowbite-react-qa-test/node_modules/@/storybook",
+    "invalid: flowbite-react@0.12.16 /Users/kasperpeulen/repos/flowbite-react-qa-test/node_modules/flowbite-react"
+  ],
+  "dependencies": {
+    "@/storybook": {
+      "version": "0.0.0",
+      "resolved": "file:../../apps/storybook",
+      "overridden": false,
+      "invalid": "\"file:/Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook\" from the root project",
+      "problems": [
+        "invalid: @/storybook@0.0.0 /Users/kasperpeulen/repos/flowbite-react-qa-test/node_modules/@/storybook"
+      ],
+      "dependencies": {
+        "@storybook/addon-docs": {
+          "version": "10.0.2",
+          "overridden": false
+        },
+        "@storybook/addon-links": {
+          "version": "10.0.2",
+          "overridden": false
+        },
+        "@storybook/addon-themes": {
+          "version": "10.0.2",
+          "overridden": false
+        },
+        "@storybook/react-vite": {
+          "version": "10.0.2",
+          "overridden": false
+        },
+        "@types/react-dom": {
+          "version": "18.3.0",
+          "overridden": false
+        },
+        "@types/react": {
+          "version": "18.3.3",
+          "overridden": false
+        },
+        "@typescript-eslint/eslint-plugin": {
+          "version": "8.19.1",
+          "overridden": false
+        },
+        "@typescript-eslint/parser": {
+          "version": "8.19.1",
+          "overridden": false
+        },
+        "@vitejs/plugin-react": {
+          "version": "4.3.4",
+          "overridden": false
+        },
+        "autoprefixer": {
+          "version": "10.4.20",
+          "overridden": false
+        },
+        "eslint-plugin-react-refresh": {
+          "version": "0.4.16",
+          "overridden": false
+        },
+        "eslint-plugin-react": {
+          "version": "7.37.3",
+          "overridden": false
+        },
+        "eslint-plugin-storybook": {
+          "version": "10.0.2",
+          "overridden": false
+        },
+        "eslint-plugin-vitest": {
+          "version": "0.5.4",
+          "overridden": false
+        },
+        "flowbite-react": {
+          "version": "0.12.16",
+          "resolved": "file:../packages/ui",
+          "overridden": false,
+          "invalid": "\"workspace:*\" from apps/storybook",
+          "problems": [
+            "invalid: flowbite-react@0.12.16 /Users/kasperpeulen/repos/flowbite-react-qa-test/node_modules/flowbite-react"
+          ],
+          "dependencies": {
+            "@farmfe/core": {
+              "version": "1.7.11",
+              "overridden": false
+            },
+            "@floating-ui/core": {
+              "version": "1.7.3",
+              "overridden": false
+            },
+            "@floating-ui/react": {
+              "version": "0.27.16",
+              "overridden": false
+            },
+            "@iarna/toml": {
+              "version": "2.2.5",
+              "overridden": false
+            },
+            "@modern-js/app-tools": {
+              "version": "2.68.18",
+              "overridden": false
+            },
+            "@parcel/plugin": {
+              "version": "2.16.0",
+              "overridden": false
+            },
+            "@rsbuild/core": {
+              "version": "1.5.17",
+              "overridden": false
+            },
+            "@rslib/core": {
+              "version": "0.16.1",
+              "overridden": false
+            },
+            "@rspack/core": {
+              "version": "1.5.8",
+              "overridden": false
+            },
+            "@testing-library/jest-dom": {
+              "version": "6.9.1",
+              "overridden": false
+            },
+            "@testing-library/react": {
+              "version": "16.3.0",
+              "overridden": false
+            },
+            "@testing-library/user-event": {
+              "version": "14.6.1",
+              "overridden": false
+            },
+            "@types/react-dom": {
+              "version": "18.3.0"
+            },
+            "@types/react": {
+              "version": "18.3.3"
+            },
+            "@typescript-eslint/eslint-plugin": {
+              "version": "8.46.2",
+              "overridden": false
+            },
+            "@typescript-eslint/parser": {
+              "version": "8.46.2",
+              "overridden": false
+            },
+            "@typescript-eslint/typescript-estree": {
+              "version": "8.46.2",
+              "overridden": false
+            },
+            "@vitejs/plugin-react": {
+              "version": "4.3.4"
+            },
+            "@vitest/coverage-v8": {
+              "version": "2.1.8",
+              "overridden": false
+            },
+            "acorn": {
+              "version": "8.15.0",
+              "overridden": false
+            },
+            "ast-types": {
+              "version": "0.14.2",
+              "overridden": false
+            },
+            "autoprefixer": {
+              "version": "10.4.21",
+              "overridden": false
+            },
+            "chokidar": {
+              "version": "4.0.3",
+              "overridden": false
+            },
+            "classnames": {
+              "version": "2.5.1",
+              "overridden": false
+            },
+            "comment-json": {
+              "version": "4.4.1",
+              "overridden": false
+            },
+            "debounce": {
+              "version": "2.2.0",
+              "overridden": false
+            },
+            "deepmerge-ts": {
+              "version": "7.1.5",
+              "overridden": false
+            },
+            "esbuild": {
+              "version": "0.25.11",
+              "overridden": false
+            },
+            "eslint-plugin-react": {
+              "version": "7.37.5",
+              "overridden": false
+            },
+            "eslint-plugin-vitest": {
+              "version": "0.5.4"
+            },
+            "estree-walker": {
+              "version": "3.0.3",
+              "overridden": false
+            },
+            "jsdom": {
+              "version": "25.0.1",
+              "overridden": false
+            },
+            "klona": {
+              "version": "2.0.6",
+              "overridden": false
+            },
+            "minimatch": {
+              "version": "10.0.3",
+              "overridden": false
+            },
+            "next": {
+              "version": "16.0.7",
+              "overridden": false
+            },
+            "package-manager-detector": {
+              "version": "1.5.0",
+              "overridden": false
+            },
+            "react-dom": {
+              "version": "18.3.1"
+            },
+            "react-icons": {
+              "version": "5.5.0",
+              "overridden": false
+            },
+            "react": {
+              "version": "18.3.1"
+            },
+            "recast": {
+              "version": "0.23.11",
+              "overridden": false
+            },
+            "rolldown": {
+              "version": "1.0.0-beta.45",
+              "overridden": false
+            },
+            "rollup-plugin-esbuild": {
+              "version": "6.2.1",
+              "overridden": false
+            },
+            "rollup-plugin-use-client": {
+              "version": "1.4.0",
+              "overridden": false
+            },
+            "rollup": {
+              "version": "4.52.5",
+              "overridden": false
+            },
+            "tailwind-merge-v2": {
+              "version": "2.6.0",
+              "overridden": false
+            },
+            "tailwind-merge-v3": {
+              "version": "3.0.1",
+              "overridden": false
+            },
+            "tailwindcss": {
+              "version": "3.4.17"
+            },
+            "typescript": {
+              "version": "5.6.3"
+            },
+            "vite": {
+              "version": "7.1.12",
+              "overridden": false
+            },
+            "vitest": {
+              "version": "2.1.8",
+              "overridden": false
+            },
+            "webpack": {
+              "version": "5.102.1",
+              "overridden": false
+            }
+          }
+        },
+        "postcss": {
+          "version": "8.4.49",
+          "overridden": false
+        },
+        "react-dom": {
+          "version": "18.3.1",
+          "overridden": false
+        },
+        "react-icons": {
+          "version": "5.2.1",
+          "overridden": false
+        },
+        "react": {
+          "version": "18.3.1",
+          "overridden": false
+        },
+        "storybook": {
+          "version": "10.0.2",
+          "overridden": false
+        },
+        "tailwindcss": {
+          "version": "3.4.17",
+          "overridden": false
+        },
+        "typescript": {
+          "version": "5.6.3",
+          "overridden": false
+        },
+        "vite": {
+          "version": "6.0.7",
+          "overridden": false
+        }
+      }
+    }
+  },
+  "error": {
+    "code": "ELSPROBLEMS",
+    "summary": "invalid: @/storybook@0.0.0 /Users/kasperpeulen/repos/flowbite-react-qa-test/node_modules/@/storybook\ninvalid: flowbite-react@0.12.16 /Users/kasperpeulen/repos/flowbite-react-qa-test/node_modules/flowbite-react",
+    "detail": ""
+  }
+}
+[11:34:41.629] [DEBUG] No installations found for @storybook/experimental-addon-test
+[11:34:41.629] [INFO] 1 project detected
+[11:34:41.629] [DEBUG] Found 1 valid projects and 0 error projects
+[11:34:41.629] [INFO] Upgrading from 10.0.2 to 10.2.0-beta.0
+[11:34:41.630] [DEBUG] Updating dependencies in /apps/storybook/.storybook...
+[11:34:41.630] [INFO] /apps/storybook/package.json
+/package.json
+[11:34:41.630] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:41.631] [DEBUG] {
+  "upgradedDependencies": []
+}
+[11:34:41.631] [DEBUG] {
+  "upgradedDevDependencies": [
+    "@storybook/addon-docs@10.2.0-beta.0",
+    "@storybook/addon-links@10.2.0-beta.0",
+    "@storybook/addon-themes@10.2.0-beta.0",
+    "@storybook/react-vite@10.2.0-beta.0",
+    "eslint-plugin-storybook@10.2.0-beta.0",
+    "storybook@10.2.0-beta.0"
+  ]
+}
+[11:34:41.631] [DEBUG] {
+  "upgradedPeerDependencies": []
+}
+[11:34:41.631] [DEBUG] Getting package.json info for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:41.631] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:41.631] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:41.631] [DEBUG] Getting package.json info for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:41.631] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:41.631] [DEBUG] Getting CLI versions from NPM for @storybook/addon-docs...
+[11:34:41.631] [DEBUG] Executing command: npm info @storybook/addon-docs version
+[11:34:42.023] [DEBUG] Getting CLI versions from NPM for @storybook/addon-links...
+[11:34:42.023] [DEBUG] Executing command: npm info @storybook/addon-links version
+[11:34:42.398] [DEBUG] Getting CLI versions from NPM for @storybook/addon-themes...
+[11:34:42.398] [DEBUG] Executing command: npm info @storybook/addon-themes version
+[11:34:42.724] [DEBUG] Getting CLI versions from NPM for @storybook/react-vite...
+[11:34:42.724] [DEBUG] Executing command: npm info @storybook/react-vite version
+[11:34:43.053] [DEBUG] Getting CLI versions from NPM for eslint-plugin-storybook...
+[11:34:43.053] [DEBUG] Executing command: npm info eslint-plugin-storybook version
+[11:34:43.349] [DEBUG] Using cached version for storybook...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.349] [DEBUG] Getting package.json info for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] {
+  "upgradedDependencies": []
+}
+[11:34:43.349] [DEBUG] {
+  "upgradedDevDependencies": []
+}
+[11:34:43.349] [DEBUG] {
+  "upgradedPeerDependencies": []
+}
+[11:34:43.349] [DEBUG] Getting package.json info for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Getting package.json info for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Getting package.json info for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.349] [INFO] Updated package versions in package.json files
+[11:34:43.350] [DEBUG] Starting automigration collection across 1 projects and 19 fixes...
+[11:34:43.350] [INFO] Checking automigrations for /apps/storybook/.storybook...
+[11:34:43.350] [DEBUG] Processing project: /apps/storybook/.storybook
+[11:34:43.350] [DEBUG] Checking fix eslintPlugin for project /apps/storybook/.storybook...
+[11:34:43.350] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.350] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.350] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.351] [DEBUG] Checking fix addon-mdx-gfm-remove for project /apps/storybook/.storybook...
+[11:34:43.351] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.351] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.351] [DEBUG] Checking fix addon-storysource-code-panel for project /apps/storybook/.storybook...
+[11:34:43.351] [DEBUG] Checking fix upgrade-storybook-related-dependencies for project /apps/storybook/.storybook...
+[11:34:43.351] [DEBUG] Checking for incompatible storybook packages...
+[11:34:43.351] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.351] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.351] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.351] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.351] [DEBUG] Checking fix initial-globals for project /apps/storybook/.storybook...
+[11:34:43.353] [DEBUG] Checking fix addon-globals-api for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Checking fix addon-a11y-addon-test for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Checking fix consolidated-imports for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Checking fix addon-experimental-test for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Using cached installed version for @storybook/experimental-addon-test...
+[11:34:43.356] [DEBUG] Checking fix rnstorybook-config for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.356] [DEBUG] Checking fix migrate-addon-console for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.356] [DEBUG] Checking fix nextjs-to-nextjs-vite for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.356] [DEBUG] Checking fix remove-addon-interactions for project /apps/storybook/.storybook...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.356] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.356] [DEBUG] Checking fix renderer-to-framework for project /apps/storybook/.storybook...
+[11:34:43.357] [DEBUG] Checking fix remove-essential-addons for project /apps/storybook/.storybook...
+[11:34:43.357] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/apps/storybook/package.json...
+[11:34:43.357] [DEBUG] Using cached package.json for /Users/kasperpeulen/repos/flowbite-react-qa-test/package.json...
+[11:34:43.357] [DEBUG] Checking fix addon-a11y-parameters for project /apps/storybook/.storybook...
+[11:34:43.357] [DEBUG] Checking fix remove-docs-autodocs for project /apps/storybook/.storybook...
+[11:34:43.358] [DEBUG] Checking fix wrap-getAbsolutePath for project /apps/storybook/.storybook...
+[11:34:43.359] [DEBUG] Checking fix fix-faux-esm-require for project /apps/storybook/.storybook...
+[11:34:43.360] [INFO] 
+Automigrations detected:
+[11:34:43.360] [INFO] ✔ wrap-getAbsolutePath
+[11:34:43.361] [INFO] 1 automigration(s) detected
+[11:34:43.361] [INFO] Running all detected automigrations:
+[11:34:43.361] [INFO]   - wrap-getAbsolutePath (/apps/storybook/.storybook)
+[11:34:43.370] [INFO] ✔ wrap-getAbsolutePath
+[11:34:43.370] [INFO] Completed automigrations for /apps/storybook/.storybook
+[11:34:43.370] [INFO] Installing dependencies...
+[11:34:43.370] [INFO] Installing dependencies...
+[11:34:43.370] [DEBUG] Executing command: bun install
+[11:34:43.383] [INFO] Installing dependencies...: bun install v1.3.5 (1e86cebd)
+
+[11:34:43.383] [INFO] Installing dependencies...: bun install v1.3.5 (1e86c
+[11:34:44.620] [INFO] Installing dependencies...: 
++ @storybook/addon-docs@10.2.0-beta.0
++ @storybook/addon-links@10.2.0-beta.0
++ @storybook/addon-themes@10.2.0-beta.0
++ @storybook/react-vite@10.2.0-beta.0
++ eslint-plugin-storybook@10.2.0-beta.0
++ storybook@10.2.0-beta.0
+
+64 packages installed [1239.00ms]
+
+[11:34:44.620] [INFO] Installing dependencies...: + @storybook/addon-docs@1
+[11:34:44.626] [INFO] Dependencies installed
+[11:34:44.626] [INFO] Dependencies installed
+[11:34:44.626] [WARN] Since you are in a monorepo, we advise you to deduplicate your dependencies. We can do this for you but it might take some time.
+[11:34:44.627] [INFO] Deduplicating dependencies...
+[11:34:44.627] [INFO] Deduplicating dependencies...
+[11:34:44.627] [DEBUG] Executing command: bun dedupe
+[11:34:44.637] [ERROR] An error occurred while deduplicating dependencies. {"error":"ExecaError: Command failed with exit code 1: bun dedupe\n\nerror: Script not found \"dedupe\"\n    at getFinalError (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:13107:10)\n    at makeError (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:14643:15)\n    at getAsyncResult (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:17289:158)\n    at handlePromise (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:17275:162)\n    at async Object.executeTask (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-72K4WVI5.js:3650:11)\n    at async BUNProxy.dedupeDependencies (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:11264:5)\n    at async upgrade (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/@storybook/cli/dist/_node-chunks/run-WSXXXA6W.js:9455:107)\n    at async file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/@storybook/cli/dist/_node-chunks/run-WSXXXA6W.js:9585:70\n    at async withTelemetry (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-UH2GWMFP.js:218:12)\n    at async Command.<anonymous> (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/@storybook/cli/dist/_node-chunks/run-WSXXXA6W.js:9581:3)"}
+[11:34:44.637] [INFO] Command failed with exit code 1: bun dedupe
+
+error: Script not found "dedupe"
+[11:34:44.638] [ERROR] [38;2;241;97;97mExecaError: Command failed with exit code 1: bun dedupe
+
+error: Script not found "dedupe"[39m
+    at getFinalError (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:13107:10)
+    at makeError (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:14643:15)
+    at getAsyncResult (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:17289:158)
+    at handlePromise (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:17275:162)
+    at async Object.executeTask (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-72K4WVI5.js:3650:11)
+    at async BUNProxy.dedupeDependencies (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-IZ3ATSWZ.js:11264:5)
+    at async upgrade (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/@storybook/cli/dist/_node-chunks/run-WSXXXA6W.js:9455:107)
+    at async file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/@storybook/cli/dist/_node-chunks/run-WSXXXA6W.js:9585:70
+    at async withTelemetry (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/storybook/dist/_node-chunks/chunk-UH2GWMFP.js:218:12)
+    at async Command.<anonymous> (file:///Users/kasperpeulen/.npm/_npx/3a52fa6fe5410433/node_modules/@storybook/cli/dist/_node-chunks/run-WSXXXA6W.js:9581:3)
+[11:34:44.642] [INFO] Storybook collects completely anonymous usage telemetry. We use it to shape Storybook's roadmap and prioritize features. You can learn more, including how to opt out, at https://storybook.js.org/telemetry
+[11:34:45.138] [ERROR] ExecaError: Command failed with exit code 1: bun dedupe
+
+error: Script not found "dedupe"
